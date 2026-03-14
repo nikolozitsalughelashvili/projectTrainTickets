@@ -1,0 +1,44 @@
+/* #region Header */
+
+/* #endregion Header */
+body {
+  font-family: Arial;
+  padding: 40px;
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+select,
+button {
+  padding: 8px;
+  font-size: 16px;
+}
+button {
+  background: #007bff;
+  color: white;
+}
+
+#results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
