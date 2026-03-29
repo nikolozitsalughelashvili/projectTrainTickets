@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/userpage.css" />
+    <title>User Page</title>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="header">
+      <div class="container flex-row headerContent">
+        <div class="logo flex-row">
+          <img src="../assets/icons/logo.png" alt="logo" />
+          <h1>Thai Food Art</h1>
+        </div>
+        <nav class="navBar flex-row">
+          <ul class="navList flex-row">
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="../index.html">MENU</a></li>
+            <li><a href="../index.html">ABOUT</a></li>
+            <li><a href="../index.html">CONTACT</a></li>
+          </ul>
+        </nav>
+        <div class="flex-row actionBtns">
+          <select id="langSelectId">
+            <option value="EN">ENG</option>
+            <option value="KA">GEO</option>
+          </select>
+          <a href="userpage.html">
+            <img src="../assets/icons/signin.png" alt="" />
+          </a>
+          <a id="cartBtn">
+            <img src="../assets/icons/cart.png" alt="" />
+          </a>
+          <button id="burgerBtn" class="burgerBtn"></button>
+        </div>
+      </div>
+    </header>
+    <!-- mobile navigation -->
+    <nav class="mobileNav flex-column" id="mobileNavId">
+      <ul class="navList flex-column">
+        <li><a href="../index.html">HOME</a></li>
+        <li><a href="../index.html">MENU</a></li>
+        <li><a href="../index.html">ABOUT</a></li>
+        <li><a href="../index.html">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- { "phoneNumber": "string", "password": "string", "email": "string",
+    "firstName": "string", "lastName": "string", "role": "string" } -->
+
+    <main class="main flex-column">
+      <h2 id="userGreetId">USER PAGE</h2>
+      <div class="buttons flex-row">
+        <h2 id="regBtn">Registration</h2>
+        <h2 id="signInBtn">Sign In</h2>
+      </div>
+      <form id="regForm" class="flex-column hidden">
+        <input type="text" id="regFirstName" placeholder="firstName" required />
+        <input type="text" id="regLastName" placeholder="lastName" required />
+        <input type="email" id="regEmail" placeholder="Email" required />
+        <input
+          type="password"
+          id="regPassword"
+          placeholder="Password"
+          required />
+        <input
+          type="number"
+          id="regNumber"
+          placeholder="Phone Number"
+          required />
+        <button type="reset" id="regReset">Reset</button>
+        <button type="submit" id="regSubmit">Register</button>
+      </form>
+      <form id="signInForm" class="flex-column">
+        <input
+          type="number"
+          id="signInNumber"
+          placeholder="Phone Number"
+          required />
+        <input
+          type="password"
+          id="signInPassword"
+          placeholder="Password"
+          required />
+
+        <button type="reset" id="signInReset">Reset</button>
+        <button type="submit" id="signInSubmit">Sign In</button>
+      </form>
+    </main>
+    <script src="../scripts/userpage.js"></script>
+  </body>
+</html>

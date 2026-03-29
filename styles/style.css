@@ -1,0 +1,93 @@
+/* #region Header */
+
+/* #endregion Header */
+body {
+  font-family: Arial;
+  padding: 40px;
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+select,
+button {
+  padding: 8px;
+  font-size: 16px;
+}
+button {
+  background: #007bff;
+  color: white;
+}
+
+#results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+/* აქედან იწყება ახალი */
+
+:root {
+  --main-color: #393e46;
+  /* --accent-color: #f66f21;
+  --accent-color2: #b79c7a;
+  --text-color-light: #e2e2e2; */
+}
+
+.hidden {
+  display: none !important;
+}
+
+.header {
+  width: 100%;
+  position: sticky;
+  /* top: 0; */
+  z-index: 100;
+  padding: 1rem;
+  background: var(--main-color);
+}
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.headerContent {
+  height: 100px;
+  justify-content: space-between;
+  padding: 1rem;
+}
+img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: cover;
+}

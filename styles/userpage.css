@@ -1,0 +1,26 @@
+main form {
+  gap: 1rem;
+}
+
+input,
+button {
+  width: 250px;
+  padding: 0.25rem 0.5rem;
+  font-size: 1rem;
+}
+
+[type="reset"] {
+  background-color: #9a6969;
+}
+[type="submit"] {
+  background-color: #45913c;
+}
+
+.buttons {
+  gap: 2rem;
+  margin: 2rem;
+}
+
+h2 {
+  cursor: pointer;
+}

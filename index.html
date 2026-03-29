@@ -4,13 +4,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="node_modules/aos/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <title>project_trainTickets</title>
   </head>
   <body>
+    <header class="header">
+      <div class="container flex-row headerContent">
+        <div class="logo flex-row">
+          <img src="./assets/icons/logo.png" alt="logo" />
+          <h1>Thai Food Art</h1>
+        </div>
+        <nav class="navBar flex-row">
+          <ul class="navList flex-row">
+            <li><a href="./index.html">HOME</a></li>
+            <li><a href="./index.html">MENU</a></li>
+            <li><a href="./index.html">ABOUT</a></li>
+            <li><a href="./index.html">CONTACT</a></li>
+          </ul>
+        </nav>
+        <div class="flex-row actionBtns">
+          <a href="../pages/userpage.html">
+            <img src="./assets/icons/signin.png" alt="" />
+          </a>
+          <a id="cartBtn">
+            <img src="./assets/icons/cart.png" alt="" />
+          </a>
+          <button id="burgerBtn" class="burgerBtn"></button>
+        </div>
+      </div>
+    </header>
+    <div class="stations"></div>
+    <div class="trains"></div>
+
+    <h1>მატარებლის ბილეთები</h1>
+
+    <div class="filters">
+      <select id="from">
+        <option value="">გამგზავრება</option>
+        <!-- <option value="თბილისი">თბილისი</option>
+        <option value="ბათუმი">ბათუმი</option> -->
+      </select>
+
+      <select id="to">
+        <option value="">დანიშნულება</option>
+        <!-- <option value="თბილისი">თბილისი</option>
+        <option value="ბათუმი">ბათუმი</option> -->
+      </select>
+
+     
+      <input type="date" id="calendari">
+ <input type="number" id="mgzraod" min="1" value="1"
+        placeholder="მგზავრების რაოდენობა" />
+      <button id="searchBtn">ძებნა</button>
+    </div>
+
+    <div id="results"></div>
+
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="node_modules/aos/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="./scripts/app.js" type="module"></script>
   </body>
 </html>
