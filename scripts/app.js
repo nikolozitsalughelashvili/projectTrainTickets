@@ -1,5 +1,7 @@
 //https://railway.stepprojects.ge/swagger/index.html
 //https://railway.stepprojects.ge/
+//https://railway.stepprojects.ge/swagger/index.html
+//https://railway.stepprojects.ge/
 console.log(1);
 // AOS.init();
 
