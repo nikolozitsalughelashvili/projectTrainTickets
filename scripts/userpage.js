@@ -1,12 +1,43 @@
 // console.log(localStorage.getItem("token"));
 
-// mobile navigation
-const burgerBtn = document.querySelector("#burgerBtn");
-const mobileNav = document.querySelector("#mobileNavId");
+const burgerBtn = document.getElementById("burgerBtn");
+const navBar = document.querySelector(".navBar");
+
+let isOpen = false;
 
 burgerBtn.addEventListener("click", () => {
-  mobileNav.classList.toggle("activeMenu");
-  burgerBtn.classList.toggle("activeBurger");
+  isOpen = !isOpen;
+
+  navBar.classList.toggle("active");
+
+  if (isOpen) {
+    burgerBtn.innerHTML = `
+                <img
+              style="width: 50px; height: 50px"
+              src="/assets/icons/xmark-solid.svg"
+              alt=""
+            />`;
+  } else {
+    burgerBtn.innerHTML = `
+                <img
+              style="width: 50px; height: 50px"
+              src="/assets/icons/bars-solid.svg"
+              alt=""
+            />`;
+  }
+});
+
+document.querySelectorAll(".navBar a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navBar.classList.remove("active");
+    burgerBtn.innerHTML = `
+                <img
+              style="width: 50px; height: 50px"
+              src="/assets/icons/bars-solid.svg"
+              alt=""
+            />`;
+    isOpen = false;
+  });
 });
 // ---------------------------------------
 const regBtn = document.querySelector("#regBtn");
@@ -129,7 +160,6 @@ async function userSignIn() {
 
   console.log(data);
   console.log(data.token);
-  alert("11111");
   localStorage.setItem("token", data.token);
   signInForm.reset();
   location.reload();

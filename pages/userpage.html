@@ -8,51 +8,45 @@
     <title>User Page</title>
   </head>
   <body>
-    <!-- Header Section -->
-    <header class="header">
+    <header style="background-color: #0056b3" class="header">
       <div class="container flex-row headerContent">
         <div class="logo flex-row">
-          <img src="../assets/icons/logo.png" alt="logo" />
-          <h1>Thai Food Art</h1>
+          <img src="/assets/icons/logo.png" alt="logo" />
+          <h1 style="color: white">Train Tickets</h1>
         </div>
         <nav class="navBar flex-row">
-          <ul class="navList flex-row">
-            <li><a href="../index.html">HOME</a></li>
-            <li><a href="../index.html">MENU</a></li>
-            <li><a href="../index.html">ABOUT</a></li>
-            <li><a href="../index.html">CONTACT</a></li>
-          </ul>
+          <a href="/index.html">HOME</a>
+          <a href="/index.html">MENU</a>
+          <a href="/index.html">ABOUT</a>
+          <a href="/index.html">CONTACT</a>
         </nav>
         <div class="flex-row actionBtns">
           <select id="langSelectId">
             <option value="EN">ENG</option>
             <option value="KA">GEO</option>
           </select>
-          <a href="userpage.html">
-            <img src="../assets/icons/signin.png" alt="" />
+          <a href="../pages/userpage.html">
+            <img class="signinwoman" src="/assets/icons/signin.png" alt="" />
           </a>
           <a id="cartBtn">
-            <img src="../assets/icons/cart.png" alt="" />
+            <img src="./assets/icons/cart.png" alt="" />
           </a>
-          <button id="burgerBtn" class="burgerBtn"></button>
+          <button id="burgerBtn" class="burgerBtn">
+            <img
+              style="width: 50px; height: 50px"
+              src="/assets/icons/bars-solid.svg"
+              alt=""
+            />
+          </button>
         </div>
       </div>
     </header>
-    <!-- mobile navigation -->
-    <nav class="mobileNav flex-column" id="mobileNavId">
-      <ul class="navList flex-column">
-        <li><a href="../index.html">HOME</a></li>
-        <li><a href="../index.html">MENU</a></li>
-        <li><a href="../index.html">ABOUT</a></li>
-        <li><a href="../index.html">CONTACT</a></li>
-      </ul>
-    </nav>
 
     <!-- { "phoneNumber": "string", "password": "string", "email": "string",
     "firstName": "string", "lastName": "string", "role": "string" } -->
 
     <main class="main flex-column">
-      <h2 id="userGreetId">USER PAGE</h2>
+      <h2 style="margin-top: 50px" id="userGreetId">USER PAGE</h2>
       <div class="buttons flex-row">
         <h2 id="regBtn">Registration</h2>
         <h2 id="signInBtn">Sign In</h2>
@@ -65,12 +59,14 @@
           type="password"
           id="regPassword"
           placeholder="Password"
-          required />
+          required
+        />
         <input
           type="number"
           id="regNumber"
           placeholder="Phone Number"
-          required />
+          required
+        />
         <button type="reset" id="regReset">Reset</button>
         <button type="submit" id="regSubmit">Register</button>
       </form>
@@ -79,12 +75,14 @@
           type="number"
           id="signInNumber"
           placeholder="Phone Number"
-          required />
+          required
+        />
         <input
           type="password"
           id="signInPassword"
           placeholder="Password"
-          required />
+          required
+        />
 
         <button type="reset" id="signInReset">Reset</button>
         <button type="submit" id="signInSubmit">Sign In</button>

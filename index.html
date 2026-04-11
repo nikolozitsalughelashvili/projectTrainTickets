@@ -10,58 +10,178 @@
     <title>project_trainTickets</title>
   </head>
   <body>
-    <header class="header">
+    <header style="background-color: #0056b3" class="header">
       <div class="container flex-row headerContent">
         <div class="logo flex-row">
           <img src="./assets/icons/logo.png" alt="logo" />
-          <h1>Thai Food Art</h1>
+          <h1 style="color: white">Train Tickets</h1>
         </div>
         <nav class="navBar flex-row">
-          <ul class="navList flex-row">
-            <li><a href="./index.html">HOME</a></li>
-            <li><a href="./index.html">MENU</a></li>
-            <li><a href="./index.html">ABOUT</a></li>
-            <li><a href="./index.html">CONTACT</a></li>
-          </ul>
+          <a href="./index.html">HOME</a>
+          <a href="./index.html">MENU</a>
+          <a href="./index.html">ABOUT</a>
+          <a href="./index.html">CONTACT</a>
         </nav>
         <div class="flex-row actionBtns">
           <a href="../pages/userpage.html">
-            <img src="./assets/icons/signin.png" alt="" />
+            <img class="signinwoman" src="./assets/icons/signin.png" alt="" />
           </a>
           <a id="cartBtn">
             <img src="./assets/icons/cart.png" alt="" />
           </a>
-          <button id="burgerBtn" class="burgerBtn"></button>
+          <button id="burgerBtn" class="burgerBtn">
+            <img
+              style="width: 50px; height: 50px"
+              src="/assets/icons/bars-solid.svg"
+              alt=""
+            />
+          </button>
         </div>
       </div>
     </header>
     <div class="stations"></div>
     <div class="trains"></div>
 
-    <h1>მატარებლის ბილეთები</h1>
-
     <div class="filters">
-      <select id="from">
-        <option value="">გამგზავრება</option>
-        <!-- <option value="თბილისი">თბილისი</option>
-        <option value="ბათუმი">ბათუმი</option> -->
-      </select>
+      <div>
+        <h1 style="margin-top: 50px">მატარებლის ბილეთები</h1>
+      </div>
+      <div class="form">
+        <div>
+          <label for="from">საიდან</label>
+          <select id="from" name="from">
+            <option value="">გამგზავრება</option>
+          </select>
+        </div>
 
-      <select id="to">
-        <option value="">დანიშნულება</option>
-        <!-- <option value="თბილისი">თბილისი</option>
-        <option value="ბათუმი">ბათუმი</option> -->
-      </select>
+        <div>
+          <label for="to">სად</label>
+          <select id="to" name="to">
+            <option value="">დანიშნულება</option>
+          </select>
+        </div>
 
-     
-      <input type="date" id="calendari">
- <input type="number" id="mgzraod" min="1" value="1"
-        placeholder="მგზავრების რაოდენობა" />
-      <button id="searchBtn">ძებნა</button>
+        <div>
+          <label for="date">გამგზავრების თარიღი</label>
+          <input type="date" id="calendari" name="date" />
+        </div>
+
+        <div>
+          <label for="amount">მგზავრების რაოდენობა</label>
+          <input
+            type="number"
+            id="mgzraod"
+            min="1"
+            value="1"
+            placeholder="მგზავრების რაოდენობა"
+            name="amount"
+          />
+        </div>
+        <button id="searchBtn">ძებნა</button>
+      </div>
     </div>
 
     <div id="results"></div>
 
+    <section id="dajavshna" style="display: none">
+      <h2>დაჯავშნის დასრულება</h2>
+      <div class="contactInfo">
+        <h3>საკონტაქტო ინფორმაცია</h3>
+        <input type="email" id="contactEmail" placeholder="ელ.ფოსტა" required />
+        <input
+          type="number"
+          id="contactPhone"
+          placeholder="ტელეფონის ნომერი"
+          required
+        />
+      </div>
+      <div class="adgilisArcheva">
+        <h3>ადგილის არჩევა</h3>
+
+        <div id="vagonisArcheva"></div>
+        <div id="adgilisArcheva" class="seat-grid"></div>
+
+        <div id="mgzavrInfo">
+          <h3>მგზავრის შესახებ ინფორმაცია</h3>
+        </div>
+
+        <div id="tanxisDatvla">
+          <h3>თანხის დაჯამება <span id="summ">0</span> ლარი</h3>
+          <button type="submit" id="continueBtn">გაგრძელება</button>
+        </div>
+      </div>
+
+      <button style="margin-top: 20px" id="ukandabruneba">
+        უკან დაბრუნება
+      </button>
+    </section>
+
+    <section id="payment-section" style="display: none">
+      <h2>გადახდა</h2>
+      <div class="payment-info">
+        <p>ჯამური თანხა: <strong id="paymentAmount">0</strong> ლარი</p>
+        <input
+          class="pay-input"
+          type="text"
+          id="cardNumber"
+          placeholder="ბარათის ნომერი"
+          maxlength="16"
+          required
+        />
+        <input
+          class="pay-input"
+          type="text"
+          id="cardHolder"
+          placeholder="ბარათის მფლობელი"
+          required
+        />
+        <input
+          class="pay-input"
+          type="text"
+          id="expiryDate"
+          placeholder="ვადა (MM/YY)"
+          required
+        />
+        <input type="text" id="cvv" placeholder="CVV" required />
+      </div>
+      <button type="submit" id="payBtn">გადახდა</button>
+
+      <button id="paymentBackBtn">უკან დაბრუნება</button>
+    </section>
+
+    <section
+      id="warmateba"
+      style="display: none; text-align: center; padding: 30px"
+    >
+      <div class="success-icon">✅</div>
+      <h2>ბილეთი წარმატებით დაიჯავშნა</h2>
+      <div id="ticketsDetails"></div>
+      <button onclick="location.reload()">მთავარზე დაბრუნება</button>
+    </section>
+
+    <section style="margin-top: 50px" id="biletebis-martva">
+      <h2>ბილეთის შემოწმება / გაუქმება</h2>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="checkTicketId"
+          placeholder="შეიყვანეთ ბილეთის ID"
+        />
+        <button id="searchTicketBtn">ძებნა</button>
+      </div>
+
+      <!-- This div will show the ticket info before cancelling -->
+      <div id="ticketResult" style="display: none" class="ticket-status-card">
+        <h3>ბილეთის ინფორმაცია</h3>
+        <div id="ticketInfoContent"></div>
+
+        <p style="color: red; font-weight: bold">გსურთ ამ ბილეთის გაუქმება?</p>
+        <button id="cancelTicketBtn" class="delete-btn">
+          ბილეთის გაუქმება
+        </button>
+      </div>
+    </section>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>

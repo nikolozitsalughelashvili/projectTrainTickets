@@ -24,3 +24,166 @@ button {
 h2 {
   cursor: pointer;
 }
+
+#signInReset,
+#regReset {
+  background-color: #00d4ff;
+  color: black;
+  border: none;
+  width: 320px;
+  border-radius: 10px;
+
+  height: 40px;
+}
+#signInReset:hover,
+#regReset:hover {
+  background-color: #00a9c1;
+  color: white;
+  cursor: pointer;
+  transition: 1s ease;
+}
+
+#signInSubmit,
+#regSubmit {
+  background-color: rgb(66, 97, 20);
+  color: black;
+  border: none;
+  width: 320px;
+  border-radius: 10px;
+  height: 40px;
+}
+
+#signInNumber,
+#signInPassword,
+#regFirstName,
+#regLastName,
+#regEmail,
+#regPhoneNumber,
+#regPassword,
+#regNumber {
+  width: 300px;
+  height: 30px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  padding-left: 10px;
+}
+#signInNumber:focus,
+#signInPassword:focus,
+#regFirstName:focus,
+#regLastName:focus,
+#regEmail:focus,
+#regPhoneNumber:focus,
+#regPassword:focus,
+#regNumber:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+#signInSubmit:hover,
+#regSubmit:hover {
+  background-color: #22662b;
+  color: white;
+  cursor: pointer;
+  transition: 1s ease;
+}
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navBar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+.logo img {
+  width: 250px;
+  height: auto;
+}
+
+.actionBtns .signinwoman {
+  width: 150px;
+  height: 150px;
+}
+
+@media (max-width: 930px) {
+  .navBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.808);
+    backdrop-filter: blur(8px);
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.1);
+
+    transition: all 0.4s ease;
+    z-index: 150;
+  }
+
+  .navBar.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .navBar a {
+    color: white;
+    font-size: 28px;
+    margin: 20px 0;
+    text-decoration: none;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+  }
+
+  .navBar.active a {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .navBar a:hover {
+    color: #00d4ff;
+    transform: scale(1.1);
+  }
+
+  .burgerBtn {
+    display: block;
+    z-index: 200;
+    position: relative;
+    width: 50px !important;
+  }
+
+  .signinwoman {
+    margin: 0px !important;
+    padding: 0px !important;
+  }
+
+  .header {
+    padding: 20px 0px !important;
+  }
+
+  #langSelectId {
+    width: 80px !important;
+    background-color: white !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .logo h1 {
+    font-size: 15px !important;
+  }
+}
